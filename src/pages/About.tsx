@@ -85,7 +85,7 @@ const About: React.FC = () => {
             transition={{ duration: 0.8 }}
             className="text-4xl lg:text-5xl font-bold mb-6"
           >
-            About Vinayaka Solar
+            About Vinayaka Solar Power Solutions
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 30 }}
@@ -112,7 +112,7 @@ const About: React.FC = () => {
                 Our Story
               </h2>
               <p className="text-lg text-gray-600 mb-6">
-                Founded in 2011, Vinayaka Solar began with a clear mission: to make solar energy 
+                Founded in 2011, Vinayaka Solar Power Solutions began with a clear mission: to make solar energy 
                 accessible and affordable for households and businesses across India.
               </p>
               <p className="text-lg text-gray-600 mb-6">
@@ -325,7 +325,7 @@ const About: React.FC = () => {
             Ready to Work with Us?
           </h2>
           <p className="text-lg sm:text-xl text-gray-300 mb-6 sm:mb-8 max-w-2xl mx-auto px-4">
-            Join our growing family of satisfied customers and experience the Vinayaka Solar difference
+            Join our growing family of satisfied customers and experience the Vinayaka Solar Power Solutions difference
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center px-4">
             <a

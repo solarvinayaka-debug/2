@@ -24,7 +24,7 @@ const Navbar: React.FC = () => {
           <div className="flex items-center">
             <Sun className="h-8 w-8 text-yellow-500 mr-2" />
             <Link to="/" className="text-2xl font-bold text-gray-800">
-              Vinayaka Solar
+              Vinayaka Solar Power Solutions
             </Link>
           </div>
 

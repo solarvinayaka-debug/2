@@ -47,7 +47,7 @@ export const articles: Article[] = [
       </ul>
       
       <h2>Local Solar Company</h2>
-      <p>Vinayaka Solar leads Chittoor with 10+ years of experience, 500+ installs, 24/7 support, and free assessments.</p>
+      <p>Vinayaka Solar Power Solutions leads Chittoor with 10+ years of experience, 500+ installs, 24/7 support, and free assessments.</p>
       
       <h2>Government Subsidies</h2>
       <ul>
@@ -109,7 +109,7 @@ export const articles: Article[] = [
       </ul>
       
       <h2>Local Solar Expertise</h2>
-      <p>Vinayaka Solar serves Tirupathi with:</p>
+      <p>Vinayaka Solar Power Solutions serves Tirupathi with:</p>
       <ul>
         <li>Local office and support team</li>
         <li>Quick installation services</li>
@@ -182,7 +182,7 @@ export const articles: Article[] = [
       </ul>
       
       <h2>Local Solar Services</h2>
-      <p>Vinayaka Solar provides in Madhanapalli:</p>
+      <p>Vinayaka Solar Power Solutions provides in Madhanapalli:</p>
       <ul>
         <li>Free site assessment</li>
         <li>Custom solar solutions</li>
@@ -272,7 +272,7 @@ additionalLocations.forEach((location, index) => {
       </ul>
       
       <h2>Local Services</h2>
-      <p>Vinayaka Solar provides comprehensive solar solutions in ${location} including installation, maintenance, and support.</p>
+      <p>Vinayaka Solar Power Solutions provides comprehensive solar solutions in ${location} including installation, maintenance, and support.</p>
       
       <h2>Government Support</h2>
       <ul>

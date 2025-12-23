@@ -1,4 +1,4 @@
-# Vinayaka Solar - Solar Panel Installation Website
+# Vinayaka Solar Power Solutions - Solar Panel Installation Website
 
 A professional, responsive website for a solar panel installation company operating in Andhra Pradesh, India.
 
@@ -140,7 +140,7 @@ Update the following files to customize content:
 ### Environment Variables
 Create a `.env` file for environment-specific configurations:
 ```env
-REACT_APP_COMPANY_NAME=Vinayaka Solar
+REACT_APP_COMPANY_NAME=Vinayaka Solar Power Solutions
 REACT_APP_PHONE_NUMBER=+919100116156
 REACT_APP_EMAIL=vinayakasolarpowersolutions@gmail.com
 ```
@@ -193,4 +193,4 @@ For support and questions:
 
 ---
 
-**Vinayaka Solar** - Powering the future with solar energy! ☀️
+**Vinayaka Solar Power Solutions** - Powering the future with solar energy! ☀️

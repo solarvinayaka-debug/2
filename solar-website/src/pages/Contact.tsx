@@ -352,7 +352,7 @@ const Contact: React.FC = () => {
                       allowFullScreen
                       loading="lazy"
                       referrerPolicy="no-referrer-when-downgrade"
-                      title="Vinayaka Solar Location"
+                      title="Vinayaka Solar Power Solutions Location"
                     ></iframe>
                   </div>
                   <div className="mt-4 flex flex-col sm:flex-row gap-2">

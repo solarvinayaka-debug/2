@@ -56,7 +56,7 @@ const Landing: React.FC = () => {
             {/* Logo and Company Name */}
             <div className="flex items-center flex-shrink-0 min-w-0">
               <Sun className="h-4 w-4 sm:h-5 sm:w-5 lg:h-6 lg:w-6 text-yellow-400 mr-1 sm:mr-1.5 lg:mr-2 flex-shrink-0" />
-              <h1 className="text-sm sm:text-base lg:text-lg font-bold text-white truncate">Vinayaka Solar</h1>
+              <h1 className="text-sm sm:text-base lg:text-lg font-bold text-white truncate">Vinayaka Solar Power Solutions</h1>
             </div>
             
             {/* Contact Buttons */}
@@ -224,7 +224,7 @@ const Landing: React.FC = () => {
       <section className="py-16 bg-white/5 w-full">
         <div className="w-full max-w-6xl mx-auto px-3 sm:px-4 lg:px-6">
           <h2 className="text-3xl lg:text-4xl font-bold text-white text-center mb-12">
-            Why Choose Vinayaka Solar?
+            Why Choose Vinayaka Solar Power Solutions?
           </h2>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -400,6 +400,39 @@ const Landing: React.FC = () => {
 
       {/* CTA Section */}
       <section className="py-20 text-center w-full">
+        <div className="w-full max-w-4xl mx-auto px-3 sm:px-4 lg:px-6">
+          <motion.div
+            initial={{ opacity: 0, scale: 0.9 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.6 }}
+          >
+            <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">
+              Don't Miss Out on ₹78,000 Subsidy!
+            </h2>
+            <p className="text-xl text-gray-200 mb-8">
+              Limited time offer. Get your free consultation today and start saving on electricity bills.
+            </p>
+            
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <a
+                href="tel:+919100116156"
+                className="bg-yellow-500 hover:bg-yellow-600 text-gray-900 px-8 py-4 rounded-lg font-bold text-lg transition-colors inline-flex items-center"
+              >
+                <Phone className="mr-2 h-5 w-5" />
+                Call Now: +91 9100116156
+              </a>
+              <a
+                href="https://wa.me/919100116156"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-lg font-bold text-lg transition-colors inline-flex items-center"
+              >
+                <MessageCircle className="mr-2 h-5 w-5" />
+                WhatsApp Us
+              </a>
+            </div>
+          </motion.div>
+        </div>
         <div className="w-full max-w-4xl mx-auto px-3 sm:px-4 lg:px-6">
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}

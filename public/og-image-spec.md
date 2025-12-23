@@ -1,11 +1,11 @@
-# Open Graph Image Specifications for Vinayaka Solar
+# Open Graph Image Specifications for Vinayaka Solar Power Solutions
 
 ## Primary OG Image
 - **Dimensions**: 1200 x 630 pixels (1.91:1 ratio)
 - **Format**: PNG or JPG
 - **File Size**: Under 1MB
 - **Content**: 
-  - Logo: Vinayaka Solar with sun icon
+  - Logo: Vinayaka Solar Power Solutions with sun icon
   - Tagline: "Leading Solar Installation in Telangana"
   - Highlight: "₹78,000 Government Subsidy Available"
   - Visual: Solar panels with blue sky background
@@ -15,7 +15,7 @@
 ### Homepage
 - **Dimensions**: 1200 x 630 pixels
 - **Content**: Company overview with solar panels
-- **Text**: "Vinayaka Solar - Power Your Future with Solar Energy"
+- **Text**: "Vinayaka Solar Power Solutions - Power Your Future with Solar Energy"
 
 ### Landing Page
 - **Dimensions**: 1200 x 630 pixels
@@ -35,12 +35,12 @@
 ### About
 - **Dimensions**: 1200 x 630 pixels
 - **Content**: Team photos with company building
-- **Text**: "About Vinayaka Solar - 10+ Years of Excellence"
+- **Text**: "About Vinayaka Solar Power Solutions - 10+ Years of Excellence"
 
 ### Contact
 - **Dimensions**: 1200 x 630 pixels
 - **Content**: Contact information with service areas map
-- **Text**: "Contact Vinayaka Solar - 7 Cities Across Telangana"
+- **Text**: "Contact Vinayaka Solar Power Solutions - 7 Cities Across Telangana"
 
 ## Social Media Platforms
 
@@ -77,7 +77,7 @@
 - **Contrast**: High contrast for accessibility
 
 ### Branding
-- **Logo**: Always include Vinayaka Solar logo
+- **Logo**: Always include Vinayaka Solar Power Solutions logo
 - **Tagline**: "Leading Solar Installation in Telangana"
 - **Contact**: +91 9100116156
 - **Website**: vinayakasolar.in

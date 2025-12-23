@@ -13,7 +13,7 @@ const Footer: React.FC = () => {
           <div className="col-span-1 lg:col-span-2">
             <div className="flex items-center mb-4">
               <Sun className="h-8 w-8 text-yellow-500 mr-2" />
-              <h3 className="text-2xl font-bold">Vinayaka Solar</h3>
+              <h3 className="text-2xl font-bold">Vinayaka Solar Power Solutions</h3>
             </div>
             <p className="text-gray-300 mb-4">
               Leading solar panel installation company serving Andhra Pradesh with premium quality 
@@ -108,7 +108,7 @@ const Footer: React.FC = () => {
         {/* Bottom Bar */}
         <div className="mt-8 pt-8 border-t border-gray-700 text-center">
           <p className="text-gray-400">
-            © {currentYear} Vinayaka Solar. All rights reserved. | 
+            © {currentYear} Vinayaka Solar Power Solutions. All rights reserved. | 
             <span className="ml-2">ISO 9001:2015 Certified</span>
           </p>
           <p className="text-gray-500 text-sm mt-2">

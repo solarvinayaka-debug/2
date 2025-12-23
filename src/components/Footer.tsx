@@ -13,7 +13,7 @@ const Footer: React.FC = () => {
             <div className="space-y-4">
               <div className="flex items-center space-x-2">
                 <Sun className="h-6 w-6 text-yellow-500" />
-                <span className="text-lg lg:text-xl font-bold">Vinayaka Solar</span>
+                <span className="text-lg lg:text-xl font-bold">Vinayaka Solar Power Solutions</span>
               </div>
               <p className="text-sm text-gray-300 leading-relaxed">
                 Leading solar energy solutions provider in Andhra Pradesh - serving Chittoor, Madhanapalli, Tirupathi, Sathyavedu, Puttur, Nagari, Palamaneru, Pileru, and surrounding areas.
@@ -91,7 +91,7 @@ const Footer: React.FC = () => {
           <div className="flex flex-col md:flex-row justify-between items-center space-y-3 md:space-y-0">
             <div className="text-center md:text-left">
               <p className="text-sm text-gray-400">
-                © 2024 Vinayaka Solar. All rights reserved. | Developed by{' '}
+                © 2024 Vinayaka Solar Power Solutions. All rights reserved. | Developed by{' '}
                 <a 
                   href="https://www.octaleads.com/" 
                   target="_blank" 
